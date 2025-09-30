@@ -1,0 +1,29 @@
+{
+  "name": "sxrx-tebra-proxy",
+  "version": "1.0.0",
+  "description": "Backend proxy for Tebra SOAP API integration",
+  "main": "backend-proxy-example.js",
+  "scripts": {
+    "start": "node backend-proxy-example.js",
+    "dev": "nodemon backend-proxy-example.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "soap": "^0.45.0",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "tebra",
+    "soap",
+    "healthcare",
+    "proxy",
+    "api"
+  ],
+  "author": "SXRX Healthcare",
+  "license": "MIT"
+}
